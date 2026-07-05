@@ -1,0 +1,35 @@
+{
+  "name": "persona-prompt-compiler",
+  "version": "0.1.0",
+  "description": "A lightweight upstream Prompt Compiler for Vercel AI SDK / agent engineering. Compiles persona, system rules, and current input into system/prompt strings.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "demo": "node --import tsx src/demo.ts"
+  },
+  "keywords": [
+    "prompt",
+    "compiler",
+    "vercel-ai-sdk",
+    "persona",
+    "ai",
+    "llm"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.7.0"
+  }
+}
